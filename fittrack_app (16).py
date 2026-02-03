@@ -523,7 +523,7 @@ def login_page():
         st.write("")
         st.info("💡 **Students:** Use any email | **Teachers:** Use any email")
     
-    with tab4:
+    with tab2:
         st.subheader("Create Your Account")
         
         # Role selection at the top
